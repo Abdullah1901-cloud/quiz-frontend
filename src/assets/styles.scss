@@ -1,0 +1,17 @@
+/* You can add global styles to this file, and also import other style files */
+@use 'primeicons/primeicons.css';
+@use '@/assets/tailwind.css';
+@use '@/assets/layout/layout.scss';
+@use '@/assets/demo/demo.scss';
+
+.p-toast-top-right {
+  right: 1rem !important;
+}
+
+@media (max-width: 480px) {
+  .p-toast-top-right {
+    right: 0.5rem !important;
+    left: 0.5rem !important;
+    width: calc(100% - 1rem);
+  }
+}
